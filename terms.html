@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Terms &amp; Audio Licenses — RingDrop</title>
-  <meta name="description" content="RingDrop Terms of Use, Apple Standard EULA reference, and open CC0 1.0 Public Domain licensing for built-in studio ringtones.">
+  <title>Terms &amp; Audio Licenses — RingDrop: Ringtone Maker</title>
+  <meta name="description" content="RingDrop: Ringtone Maker Terms of Use, Apple Standard EULA reference, and open CC0 1.0 Public Domain licensing for built-in studio ringtones.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page-title="page.termsTitle">
   <header class="site-header is-wide">
     <div class="header-inner">
       <a class="brand" href="index.html">
@@ -18,21 +18,35 @@
       </a>
 
       <div class="header-controls">
-        <button id="lang-toggle" class="lang-toggle" type="button" aria-pressed="false" aria-label="Switch language to Ukrainian">UA</button>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="en">EN • English</option>
+          <option value="uk">UK • Українська</option>
+          <option value="de">DE • Deutsch</option>
+          <option value="es">ES • Español</option>
+          <option value="fr">FR • Français</option>
+          <option value="it">IT • Italiano</option>
+          <option value="pl">PL • Polski</option>
+          <option value="pt">PT • Português</option>
+          <option value="nl">NL • Nederlands</option>
+          <option value="tr">TR • Türkçe</option>
+          <option value="ja">JA • 日本語</option>
+          <option value="ko">KO • 한국어</option>
+          <option value="zh-Hans">ZH • 简体中文</option>
+        </select>
 
         <nav class="site-nav" aria-label="Primary">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
             </svg>
-            <span data-uk="Меню">Menu</span>
+            <span data-i18n="nav.menu">Menu</span>
           </button>
 
           <ul id="site-menu" class="site-menu">
-            <li><a href="index.html" data-uk="Головна">Home</a></li>
-            <li><a href="support.html" data-uk="Підтримка">Support</a></li>
-            <li><a href="privacy.html" data-uk="Приватність">Privacy</a></li>
-            <li><a href="terms.html" aria-current="page" data-uk="Умови та аудіо">Terms &amp; Audio</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></li>
+            <li><a href="terms.html" aria-current="page" data-i18n="nav.terms">Terms &amp; Audio</a></li>
           </ul>
         </nav>
       </div>
@@ -41,35 +55,35 @@
 
   <main class="container">
     <header class="doc-header">
-      <h1 data-uk="Умови використання та аудіоліцензії">Terms of Use &amp; Audio Licenses</h1>
-      <p class="doc-meta" data-uk="Оновлено: 9 грудня 2026 року">Effective Date: December 9, 2026</p>
+      <h1 data-i18n="term.title">Terms of Use &amp; Audio Licenses</h1>
+      <p class="doc-meta" data-i18n="term.meta">Effective Date: December 9, 2026</p>
     </header>
 
     <div class="doc-body">
       <section class="doc-section">
-        <h2 data-uk="1. Загальні умови">1. Application License</h2>
-        <p data-uk="Завантажуючи або використовуючи RingDrop через Apple App Store, ти погоджуєшся зі стандартною ліцензійною угодою Apple (Standard EULA). Додаток надається як локальний інструмент для персональної обробки аудіо та відео.">
+        <h2 data-i18n="term.s1Title">1. Application License</h2>
+        <p data-i18n="term.s1Body">
           By downloading or using RingDrop from the Apple App Store, you agree to the Apple Standard Licensed Application End User License Agreement (EULA). RingDrop is provided strictly as an on-device utility for personal audio and video editing.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="2. Контент користувача">2. User Content &amp; Rights</h2>
-        <p data-uk="Ти зберігаєш повні права на власні відео, голосові записи та аудіофайли, які обробляєш у RingDrop. Користувач самостійно відповідає за те, щоб імпортовані локальні файли використовувались із дотриманням авторських прав.">
+        <h2 data-i18n="term.s2Title">2. User Content &amp; Rights</h2>
+        <p data-i18n="term.s2Body">
           You retain full ownership of any videos, recordings, or audio files you import into RingDrop. You are responsible for ensuring you have the legal right to use any local media you choose to convert into personal ringtones.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="3. Покупка Pro Lifetime та повернення коштів">3. One-Time Pro Unlock &amp; Refunds</h2>
-        <p data-uk="Перші 2 експорти рингтонів у RingDrop безкоштовні. Покупка RingDrop Pro Lifetime є разовим платежем без автоматичного поновлення підписки. Керування покупками та запити на повернення коштів здійснюються через Apple App Store відповідно до правил Apple.">
-          Your first 2 ringtone exports are included free. RingDrop Pro Lifetime is a one-time non-consumable purchase processed by Apple with no recurring subscription charges. Refund requests are handled directly by Apple through reportaproblem.apple.com.
+        <h2 data-i18n="term.s3Title">3. One-Time Pro Unlock &amp; Refunds</h2>
+        <p data-i18n="term.s3Body">
+          Your first 2 ringtone or alert tone exports in RingDrop: Ringtone Maker are included free. RingDrop Pro Lifetime ($4.99) is a one-time non-consumable purchase processed by Apple with no recurring subscription charges. Refund requests are handled directly by Apple through reportaproblem.apple.com.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="4. Вбудовані студійні тони (CC0 1.0 Public Domain)">4. Built-in Studio Tones (CC0 1.0 Public Domain)</h2>
-        <p data-uk="Усі 5 вбудованих у RingDrop студійних мелодій поширюються за відкритою ліцензією Creative Commons Zero 1.0 Universal (CC0 1.0 — суспільне надбання).">
+        <h2 data-i18n="term.s4Title">4. Built-in Studio Tones (CC0 1.0 Public Domain)</h2>
+        <p data-i18n="term.s4Body">
           All 5 built-in studio ringtone presets bundled in RingDrop are released under Creative Commons Zero 1.0 Universal (CC0 1.0 Public Domain Dedication):
         </p>
 
@@ -77,9 +91,9 @@
           <table>
             <thead>
               <tr>
-                <th data-uk="Назва в додатку">Preset Name</th>
-                <th data-uk="Оригінальний трек / Джерело">Source Track</th>
-                <th data-uk="Ліцензія">License</th>
+                <th data-i18n="term.thPreset">Preset Name</th>
+                <th data-i18n="term.thSource">Source Track</th>
+                <th data-i18n="term.thLicense">License</th>
               </tr>
             </thead>
             <tbody>
@@ -117,16 +131,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 RingDrop. <span data-uk="100% локально на iPhone.">100% On-Device Audio Studio.</span></p>
+      <p>© 2026 RingDrop. <span data-i18n="footer.tagline">100% On-Device Audio Studio.</span></p>
       <nav class="footer-links" aria-label="Footer">
-        <a href="index.html" data-uk="Головна">Home</a>
-        <a href="support.html" data-uk="Підтримка і FAQ">Support &amp; FAQ</a>
-        <a href="privacy.html" data-uk="Політика конфіденційності">Privacy Policy</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
         <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
       </nav>
     </div>
   </footer>
 
+  <script src="i18n.js" defer></script>
   <script src="site.js" defer></script>
 </body>
 </html>

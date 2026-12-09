@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>RingDrop — Video to Ringtone Studio for iPhone</title>
-  <meta name="description" content="Turn any iPhone video, voice memo, or audio file into a custom ringtone in 15 seconds. Works directly on iOS 26+ without GarageBand. Pay once ($4.99), zero subscriptions.">
-  <meta property="og:title" content="RingDrop — Video to Ringtone Studio for iPhone">
-  <meta property="og:description" content="Extract audio from video, trim to 29.95s, normalize loudness, and set as iPhone ringtone — 100% offline.">
+  <title>RingDrop: Ringtone Maker — Video to Ringtone &amp; Alert Studio for iPhone</title>
+  <meta name="description" content="Turn any iPhone video, MP4/MOV file, or voice memo into a ringtone or alert tone in seconds. Slowed + Reverb, Sped Up, auto-zoom waveform, 6 themes, 13 languages, ~4 MB offline.">
+  <meta property="og:title" content="RingDrop: Ringtone Maker — Video to Ringtone &amp; Alert Studio for iPhone">
+  <meta property="og:description" content="Extract audio from videos and files, trim to 29.95s or 5s alerts with auto-zoom and Slowed + Reverb, and set on iOS 26+ without GarageBand.">
   <meta property="og:image" content="assets/app-icon.png">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page-title="page.homeTitle">
   <header class="site-header is-wide">
     <div class="header-inner">
       <a class="brand" href="index.html">
@@ -22,21 +22,35 @@
       </a>
 
       <div class="header-controls">
-        <button id="lang-toggle" class="lang-toggle" type="button" aria-pressed="false" aria-label="Switch language to Ukrainian">UA</button>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="en">EN • English</option>
+          <option value="uk">UK • Українська</option>
+          <option value="de">DE • Deutsch</option>
+          <option value="es">ES • Español</option>
+          <option value="fr">FR • Français</option>
+          <option value="it">IT • Italiano</option>
+          <option value="pl">PL • Polski</option>
+          <option value="pt">PT • Português</option>
+          <option value="nl">NL • Nederlands</option>
+          <option value="tr">TR • Türkçe</option>
+          <option value="ja">JA • 日本語</option>
+          <option value="ko">KO • 한국어</option>
+          <option value="zh-Hans">ZH • 简体中文</option>
+        </select>
 
         <nav class="site-nav" aria-label="Primary">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
             </svg>
-            <span data-uk="Меню">Menu</span>
+            <span data-i18n="nav.menu">Menu</span>
           </button>
 
           <ul id="site-menu" class="site-menu">
-            <li><a href="index.html" aria-current="page" data-uk="Головна">Home</a></li>
-            <li><a href="support.html" data-uk="Підтримка">Support</a></li>
-            <li><a href="privacy.html" data-uk="Приватність">Privacy</a></li>
-            <li><a href="terms.html" data-uk="Умови та аудіо">Terms &amp; Audio</a></li>
+            <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+            <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></li>
+            <li><a href="terms.html" data-i18n="nav.terms">Terms &amp; Audio</a></li>
           </ul>
         </nav>
       </div>
@@ -46,19 +60,19 @@
   <main>
     <section class="container hero" aria-labelledby="hero-title">
       <div>
-        <span class="pill-badge" data-uk="iOS 26+ • Без GarageBand • 100% офлайн">iOS 26+ • No GarageBand • 100% Offline</span>
-        <h1 id="hero-title" data-uk="Перетвори будь-яке відео на рингтон для iPhone.">Turn any video into an iPhone ringtone in seconds.</h1>
-        <p class="hero-lead" data-uk="Витягни звук із відео, аудіофайлу чи запиши голос з мікрофона. Обріж до 30 секунд із точністю 0.1 с, підсиль гучність і встанови прямо через меню «Поділитися».">
-          Extract audio from Photos video, local files, or voice recordings. Trim with 0.1s precision, normalize loudness, and install directly via iOS Share Sheet.
+        <span class="pill-badge" data-i18n="hero.badge">iOS 26+ • No GarageBand • ~4 MB Offline</span>
+        <h1 id="hero-title" data-i18n="hero.title">Turn any video into an iPhone ringtone or alert tone.</h1>
+        <p class="hero-lead" data-i18n="hero.lead">
+          Extract audio from Photos, MP4/MOV files, or Voice Recorder. Cut 30s Ringtones or 5s Alerts with auto-zoom, add Slowed + Reverb, loop short clips, and install via iOS Share Sheet.
         </p>
 
         <div class="cta-row" id="download">
-          <a class="btn-primary" href="#pricing" data-uk="Спробувати безкоштовно в App Store">Download on App Store</a>
-          <a class="btn-secondary" href="support.html#guide" data-uk="Як це працює на iOS 26+">How it works on iOS 26+</a>
+          <a class="btn-primary" href="#pricing" data-i18n="hero.ctaPrimary">Download on App Store</a>
+          <a class="btn-secondary" href="support.html#guide" data-i18n="hero.ctaSecondary">How it works on iOS 26+</a>
         </div>
 
-        <p class="hero-trust" data-uk="2 безкоштовні експорти • Далі $4.99 назавжди без підписок і реклами • 13 мов">
-          2 free exports included • Unlock forever for $4.99 (no weekly subscriptions, no ads) • 13 languages
+        <p class="hero-trust" data-i18n="hero.trust">
+          2 free exports included • Unlock forever for $4.99 (no subscriptions, no ads) • 6 themes • 13 languages
         </p>
       </div>
 
@@ -66,9 +80,14 @@
         <div class="studio-head">
           <span class="studio-title">
             <span class="studio-dot" aria-hidden="true"></span>
-            <span data-uk="Прев’ю студії • City Sunshine (CC0)">Studio Preview • City Sunshine (CC0)</span>
+            <span data-i18n="studio.title">Studio Preview • City Sunshine (CC0)</span>
           </span>
-          <span class="cap-badge">29.95s max</span>
+          <span id="studio-cap-badge" class="cap-badge">29.95s max</span>
+        </div>
+
+        <div class="segmented-row" role="group" aria-label="Clip mode">
+          <button class="seg-btn" type="button" data-mode-choice="ringtone" aria-pressed="true" data-i18n="studio.modeRingtone">Ringtone (30s)</button>
+          <button class="seg-btn" type="button" data-mode-choice="alert" aria-pressed="false" data-i18n="studio.modeAlert">Alert (5s)</button>
         </div>
 
         <div id="studio-waveform" class="waveform-box" role="region" aria-label="Waveform selector">
@@ -79,83 +98,101 @@
 
         <div class="time-readouts">
           <div class="time-chip">
-            <span class="label" data-uk="ПОЧАТОК">START</span>
+            <span class="label" data-i18n="studio.start">START</span>
             <span id="wf-start" class="val">0:02.0</span>
           </div>
           <div class="time-chip">
-            <span class="label" data-uk="ТРИВАЛІСТЬ">CLIP</span>
+            <span class="label" data-i18n="studio.clip">CLIP</span>
             <span id="wf-duration" class="val">12.0s</span>
           </div>
           <div class="time-chip">
-            <span class="label" data-uk="КІНЕЦЬ">END</span>
+            <span class="label" data-i18n="studio.end">END</span>
             <span id="wf-end" class="val">0:14.0</span>
           </div>
         </div>
 
+        <div class="segmented-row" role="group" aria-label="Sound effect preset">
+          <button class="seg-btn" type="button" data-effect-choice="original" aria-pressed="true" data-i18n="studio.effectOriginal">Original</button>
+          <button class="seg-btn" type="button" data-effect-choice="slowed" aria-pressed="false">Slowed + Reverb</button>
+          <button class="seg-btn" type="button" data-effect-choice="spedup" aria-pressed="false">Sped Up</button>
+        </div>
+
         <div class="studio-controls">
           <button id="studio-play-btn" class="btn-primary" type="button">
-            <span id="studio-play-label" data-uk="Прослухати фрагмент">Preview Ringtone</span>
+            <span id="studio-play-label" data-i18n="studio.previewBtn">Preview Ringtone</span>
           </button>
-          <span class="studio-hint" data-uk="Натисни або перетягни по хвилі">Tap or drag waveform</span>
+          <span class="studio-hint" data-i18n="studio.hint">Tap inside clip to jump • Drag to move</span>
+        </div>
+
+        <div class="accent-bar">
+          <span class="accent-label" data-i18n="studio.accentLabel">Theme Accent</span>
+          <div class="accent-swatches" role="group" aria-label="Accent color theme">
+            <button class="swatch-btn" type="button" data-accent-choice="vermilion" aria-pressed="true" aria-label="Vermilion" style="--swatch: #FF4D2E;"></button>
+            <button class="swatch-btn" type="button" data-accent-choice="cobalt" aria-pressed="false" aria-label="Blue" style="--swatch: #2563EB;"></button>
+            <button class="swatch-btn" type="button" data-accent-choice="violet" aria-pressed="false" aria-label="Violet" style="--swatch: #7C3AED;"></button>
+            <button class="swatch-btn" type="button" data-accent-choice="emerald" aria-pressed="false" aria-label="Emerald" style="--swatch: #0F9D6B;"></button>
+            <button class="swatch-btn" type="button" data-accent-choice="rose" aria-pressed="false" aria-label="Rose" style="--swatch: #E11D48;"></button>
+            <button class="swatch-btn" type="button" data-accent-choice="amber" aria-pressed="false" aria-label="Amber" style="--swatch: #D97706;"></button>
+          </div>
         </div>
       </aside>
     </section>
 
     <section class="container section" aria-labelledby="how-title">
       <div class="section-head">
-        <h2 id="how-title" data-uk="3 кроки — і дзвінок звучить по-твоєму">Three taps from video clip to custom ringtone</h2>
-        <p data-uk="На iOS 26+ більше не потрібно експортувати проєкти через GarageBand або підключати iPhone до Mac.">On iOS 26+, Apple lets you set M4A/MP3 audio straight from the Share Sheet — no GarageBand detour required.</p>
+        <h2 id="how-title" data-i18n="how.title">Three taps from video clip to custom ringtone</h2>
+        <p data-i18n="how.subtitle">On iOS 26+, Apple lets you set M4A audio straight from the Share Sheet — no GarageBand detour required.</p>
       </div>
 
       <div class="grid-3">
         <article class="card">
           <span class="step-num">1</span>
-          <h3 data-uk="Обери джерело звуку">Pick your audio source</h3>
-          <p data-uk="Відео з фотогалереї, аудіофайл (MP3, M4A, WAV), запис із мікрофона або один із 5 вбудованих студійних тонів CC0.">Pick any video from Photos, import an MP3/M4A/WAV file, record voice live, or test one of 5 built-in CC0 studio tones.</p>
+          <h3 data-i18n="how.s1Title">Pick your audio source</h3>
+          <p data-i18n="how.s1Body">Pick any video from Photos, import MP3/M4A/WAV/MP4/MOV from Files, record voice live, or test 5 built-in CC0 studio tones.</p>
         </article>
         <article class="card">
           <span class="step-num">2</span>
-          <h3 data-uk="Обріж і підсиль звук">Trim &amp; polish locally</h3>
-          <p data-uk="Вибери точний уривок до 29.95 с, додай плавний старт/затухання, нормалізуй тихі ролики й підкрути гучність.">Select your exact hook (under 29.95s), apply smooth Fade In/Out, loudness normalization, and clean volume boost.</p>
+          <h3 data-i18n="how.s2Title">Trim &amp; polish locally</h3>
+          <p data-i18n="how.s2Body">Choose Ringtone (30s) or Alert (5s) with auto-zoom &amp; minimap, apply live Fade In/Out, Slowed + Reverb, Sped Up, or 20s short-clip loop.</p>
         </article>
         <article class="card">
           <span class="step-num">3</span>
-          <h3 data-uk="Натисни «Використати як рингтон»">Tap “Use as Ringtone”</h3>
-          <p data-uk="Відкрий системне меню «Поділитися» — iOS миттєво додасть твій рингтон у Налаштування → Звуки й вібрація.">Open the iOS Share Sheet and select Use as Ringtone — active immediately in Settings → Sounds &amp; Haptics.</p>
+          <h3 data-i18n="how.s3Title">Tap “Use as Ringtone”</h3>
+          <p data-i18n="how.s3Body">Open the iOS Share Sheet and tap Use as Ringtone — active immediately in iOS Settings for calls, texts, and alarms.</p>
         </article>
       </div>
     </section>
 
     <section class="container section" aria-labelledby="features-title">
       <div class="section-head">
-        <h2 id="features-title" data-uk="Створено як справжня аудіостудія, а не рекламний спам">Built like a real audio utility</h2>
-        <p data-uk="Усі перетворення, DSP-обробка та аналіз хвилі виконуються виключно на процесорі твого iPhone.">Zero cloud uploads, zero trackers, and authentic studio DSP running entirely on-device.</p>
+        <h2 id="features-title" data-i18n="feat.title">Built like a real audio utility</h2>
+        <p data-i18n="feat.subtitle">Zero cloud uploads, zero trackers, and authentic studio DSP running locally inside an ultralight ~4 MB app.</p>
       </div>
 
       <div class="grid-3">
         <article class="card">
-          <h3 data-uk="Витягування аудіо з відео">Video Audio Extraction</h3>
-          <p data-uk="Конвертуй збережені відео з галереї чи через Share Extension у чистий стерео AAC 44.1 кГц / 192 кбіт/с.">Convert clips from Photos or any app via Share Extension into crisp 44.1 kHz / 192 kbps stereo AAC.</p>
+          <h3 data-i18n="feat.f1Title">Ringtone (30s) &amp; Alert (5s) Modes</h3>
+          <p data-i18n="feat.f1Body">Switch effortlessly between full 30s call ringtones and punchy 1–5s notification tones with saved selection spans.</p>
         </article>
         <article class="card">
-          <h3 data-uk="Нормалізація та підсилення">Peak Normalization &amp; Boost</h3>
-          <p data-uk="Тихий звук із відео вирівнюється до -0.5 dBFS із м’яким лімітером без кліпінгу та спотворень.">Quiet clips are brought up to -0.5 dBFS with a soft limiter so calls cut through clearly without distortion.</p>
+          <h3 data-i18n="feat.f2Title">Slowed + Reverb &amp; Sped Up</h3>
+          <p data-i18n="feat.f2Body">On-device 0.85× Slowed + stereo Reverb and 1.22× Sped Up presets with instant real-time preview before exporting.</p>
         </article>
         <article class="card">
-          <h3 data-uk="Диктофон у форматі PCM">Studio Voice Recorder</h3>
-          <p data-uk="Записуй голос, гітару або смішні фрази прямо у додатку та одразу ріж їх на рингтон.">Record voice memos or live sound in lossless PCM and jump straight into waveform trimming.</p>
+          <h3 data-i18n="feat.f3Title">Auto-Zoom, Minimap &amp; Tap-to-Seek</h3>
+          <p data-i18n="feat.f3Body">Long tracks auto-zoom with a full-track minimap, tap anywhere inside the clip to hear from that instant, plus live Fade In/Out preview.</p>
         </article>
         <article class="card">
-          <h3 data-uk="5 вбудованих треків CC0">5 Built-in Studio Tones</h3>
-          <p data-uk="Перевір весь процес миттєво на 5 готових мелодіях із відкритою ліцензією Public Domain.">Test trimming and exporting right away with 5 crisp, royalty-free CC0 1.0 Public Domain tracks.</p>
+          <h3 data-i18n="feat.f4Title">Loop Short Clips &amp; Boost</h3>
+          <p data-i18n="feat.f4Body">Seamlessly loops short 2–5s clips up to 20s with crossfades so iOS doesn’t insert silence, plus -0.5 dBFS peak normalization.</p>
         </article>
         <article class="card">
-          <h3 data-uk="M4A (iOS 26+) та M4R (Classic)">M4A &amp; Classic M4R</h3>
-          <p data-uk="Рекомендований M4A для прямого встановлення в iOS 26+ або класичний M4R для Finder і GarageBand.">Export directly as M4A for iOS 26+ Share Sheet or M4R for Finder sync and GarageBand.</p>
+          <h3 data-i18n="feat.f5Title">Photos, Files (MP4/MOV) &amp; Mic</h3>
+          <p data-i18n="feat.f5Body">Extract audio from Photos videos, open MP3/M4A/WAV/MP4/MOV from Files, record voice in PCM, or try 5 built-in CC0 tones.</p>
         </article>
         <article class="card">
-          <h3 data-uk="100% приватності офлайн">100% On-Device Privacy</h3>
-          <p data-uk="Немає серверів, реєстрацій та аналітики. Твої відео та записи ніколи не покидають телефон.">No accounts, no servers, and no tracking SDKs. Your media stays strictly inside your iPhone.</p>
+          <h3 data-i18n="feat.f6Title">6 Accent Themes &amp; 13 Languages</h3>
+          <p data-i18n="feat.f6Body">Customize Light/Dark mode, 6 accent colors, and optional winter decor across 13 languages — 100% offline privacy.</p>
         </article>
       </div>
     </section>
@@ -163,22 +200,22 @@
     <section id="pricing" class="container section" aria-labelledby="pricing-title">
       <div class="pricing-box">
         <div>
-          <span class="pill-badge" data-uk="Чесна монетизація">Honest Pricing</span>
-          <h2 id="pricing-title" data-uk="Заплати один раз. Забудь про підписки.">Pay Once. Keep Forever.</h2>
+          <span class="pill-badge" data-i18n="price.badge">Honest Pricing</span>
+          <h2 id="pricing-title" data-i18n="price.title">Pay Once. Keep Forever.</h2>
           <div class="price-tag">
             <span class="price-amount">$4.99</span>
-            <span class="price-note" data-uk="Разова покупка • Безліміт назавжди">One-time Lifetime • No subscription</span>
+            <span class="price-note" data-i18n="price.note">One-time Lifetime • No subscription</span>
           </div>
-          <p class="hero-trust" data-uk="Почни з 2 безкоштовних рингтонів, щоб перевірити якість на своєму iPhone перед покупкою.">
-            Includes 2 full free ringtone exports so you can verify everything on your iPhone first.
+          <p class="hero-trust" data-i18n="price.trust">
+            Includes 2 full free ringtone or alert exports so you can verify everything on your iPhone first.
           </p>
         </div>
 
         <ul class="check-list">
-          <li data-uk="2 перші рингтони — повністю безкоштовно">2 full exports completely free</li>
-          <li data-uk="Жодних тижневих списань по $7.99/тиж">Zero $7.99/week dark-pattern trials</li>
-          <li data-uk="Жодної реклами на весь екран">Zero ads or pop-up interruptions</li>
-          <li data-uk="Працює Family Sharing (Сімейний доступ Apple)">Supports Apple Family Sharing</li>
+          <li data-i18n="price.c1">2 full exports completely free</li>
+          <li data-i18n="price.c2">Zero $7.99/week dark-pattern trials</li>
+          <li data-i18n="price.c3">Zero ads, pop-ups, or tracking SDKs</li>
+          <li data-i18n="price.c4">Ultralight ~4 MB size + Apple Family Sharing</li>
         </ul>
       </div>
     </section>
@@ -186,16 +223,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 RingDrop. <span data-uk="100% локально на iPhone.">100% On-Device Audio Studio.</span></p>
+      <p>© 2026 RingDrop. <span data-i18n="footer.tagline">100% On-Device Audio Studio.</span></p>
       <nav class="footer-links" aria-label="Footer">
-        <a href="support.html" data-uk="Підтримка і FAQ">Support &amp; FAQ</a>
-        <a href="privacy.html" data-uk="Політика конфіденційності">Privacy Policy</a>
-        <a href="terms.html" data-uk="Умови та ліцензії">Terms &amp; Licenses</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="footer.terms">Terms &amp; Licenses</a>
         <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
       </nav>
     </div>
   </footer>
 
+  <script src="i18n.js" defer></script>
   <script src="site.js" defer></script>
 </body>
 </html>

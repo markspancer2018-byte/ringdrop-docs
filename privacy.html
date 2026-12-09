@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Privacy Policy — RingDrop</title>
+  <title>Privacy Policy — RingDrop: Ringtone Maker</title>
   <meta name="description" content="RingDrop Privacy Policy: 100% on-device audio and video processing with zero servers, zero tracking, and zero personal data collection.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page-title="page.privacyTitle">
   <header class="site-header is-wide">
     <div class="header-inner">
       <a class="brand" href="index.html">
@@ -18,21 +18,35 @@
       </a>
 
       <div class="header-controls">
-        <button id="lang-toggle" class="lang-toggle" type="button" aria-pressed="false" aria-label="Switch language to Ukrainian">UA</button>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="en">EN • English</option>
+          <option value="uk">UK • Українська</option>
+          <option value="de">DE • Deutsch</option>
+          <option value="es">ES • Español</option>
+          <option value="fr">FR • Français</option>
+          <option value="it">IT • Italiano</option>
+          <option value="pl">PL • Polski</option>
+          <option value="pt">PT • Português</option>
+          <option value="nl">NL • Nederlands</option>
+          <option value="tr">TR • Türkçe</option>
+          <option value="ja">JA • 日本語</option>
+          <option value="ko">KO • 한국어</option>
+          <option value="zh-Hans">ZH • 简体中文</option>
+        </select>
 
         <nav class="site-nav" aria-label="Primary">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
             </svg>
-            <span data-uk="Меню">Menu</span>
+            <span data-i18n="nav.menu">Menu</span>
           </button>
 
           <ul id="site-menu" class="site-menu">
-            <li><a href="index.html" data-uk="Головна">Home</a></li>
-            <li><a href="support.html" data-uk="Підтримка">Support</a></li>
-            <li><a href="privacy.html" aria-current="page" data-uk="Приватність">Privacy</a></li>
-            <li><a href="terms.html" data-uk="Умови та аудіо">Terms &amp; Audio</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+            <li><a href="privacy.html" aria-current="page" data-i18n="nav.privacy">Privacy</a></li>
+            <li><a href="terms.html" data-i18n="nav.terms">Terms &amp; Audio</a></li>
           </ul>
         </nav>
       </div>
@@ -41,64 +55,64 @@
 
   <main class="container">
     <header class="doc-header">
-      <h1 data-uk="Політика конфіденційності RingDrop">RingDrop Privacy Policy</h1>
-      <p class="doc-meta" data-uk="Оновлено: 9 грудня 2026 року">Effective Date: December 9, 2026</p>
+      <h1 data-i18n="priv.title">RingDrop Privacy Policy</h1>
+      <p class="doc-meta" data-i18n="priv.meta">Effective Date: December 9, 2026</p>
     </header>
 
     <div class="doc-body">
       <section class="callout-success">
-        <h2 data-uk="Коротко: ми не збираємо жодних даних (Data Not Collected)">Summary: Data Not Collected</h2>
-        <p data-uk="RingDrop обробляє відео, аудіофайли та голосові записи на 100% локально на твоєму iPhone. Додаток не має власних серверів, не містить рекламних або аналітичних трекерів і ніколи не передає медіафайли третім особам.">
+        <h2 data-i18n="priv.sumTitle">Summary: Data Not Collected</h2>
+        <p data-i18n="priv.sumBody">
           RingDrop processes all videos, audio files, and microphone recordings 100% locally on your iPhone. RingDrop operates no servers, embeds no third-party analytics or ad SDKs, and never transmits your media off your device.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="1. Локальна обробка медіафайлів">1. On-Device Media Processing</h2>
-        <p data-uk="Коли ти вибираєш відео з галереї, імпортуєш аудіофайл або використовуєш Share Extension, декодування, формування звукової хвилі, нормалізація та кодування у .m4a / .m4r виконуються виключно всередині пісочниці додатка на твоєму пристрої за допомогою системного фреймворку Apple AVFoundation.">
-          When you pick a video from Photos, open an audio file from Files, or use the Share Extension, decoding, waveform extraction, loudness normalization, and encoding to .m4a / .m4r happen exclusively inside RingDrop’s app sandbox using Apple’s AVFoundation framework.
+        <h2 data-i18n="priv.s1Title">1. On-Device Media Processing</h2>
+        <p data-i18n="priv.s1Body">
+          When you pick a video from Photos, import audio or video files (MP3, M4A, WAV, MP4, MOV) from Files, or record voice audio, decoding, waveform extraction, Slowed + Reverb / Sped Up DSP, short-clip looping, loudness normalization, and encoding to .m4a / .m4r happen exclusively inside RingDrop’s app sandbox using Apple’s AVFoundation framework.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="2. Дозволи пристрою (Мікрофон та Фото)">2. Device Permissions</h2>
+        <h2 data-i18n="priv.s2Title">2. Device Permissions</h2>
         <ul>
-          <li data-uk="Фотогалерея (NSPhotoLibraryUsageDescription): використовується системний iOS PhotosPicker лише для того, щоб ти міг вибрати конкретне відео і витягти з нього аудіо.">Photos Library: accessed via Apple’s privacy-preserving PhotosPicker solely so you can choose a specific video to extract its audio track.</li>
-          <li data-uk="Мікрофон (NSMicrophoneUsageDescription): активується лише тоді, коли ти натискаєш кнопку запису в екрані диктофона.">Microphone: accessed strictly when you explicitly start a live voice or sound recording inside the recorder sheet.</li>
+          <li data-i18n="priv.s2Item1">Photos Library (Private Access via Apple PhotosPicker): RingDrop does not request full library access and only receives the single video you explicitly choose.</li>
+          <li data-i18n="priv.s2Item2">Microphone: accessed strictly when you explicitly start a live voice or sound recording inside the recorder sheet.</li>
         </ul>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="3. Локальне сховище (UserDefaults)">3. Local Preferences &amp; Storage</h2>
-        <p data-uk="Експортовані рингтони зберігаються локально в папці Documents/Ringtones додатка, де ти можеш будь-коли їх перейменувати або видалити. Системний UserDefaults зберігає лише базові налаштування інтерфейсу (формат експорту за замовчуванням, стан декорацій, лічильник безкоштовних експортів і статус разової покупки Pro).">
-          Exported ringtones are stored locally in your app Documents directory and can be deleted by you at any time. Apple UserDefaults is used solely to remember local preferences such as default export format, free export count, and Pro unlock state.
+        <h2 data-i18n="priv.s3Title">3. Local Preferences &amp; Storage</h2>
+        <p data-i18n="priv.s3Body">
+          Exported ringtones and alert tones are stored locally in your app Documents directory and can be renamed or deleted by you at any time. Apple UserDefaults stores only local preferences such as default export format, Light/Dark theme mode, accent color preset, winter decor toggle, free export count, and Pro unlock state.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="4. Вбудовані покупки (App Store / StoreKit)">4. In-App Purchases</h2>
-        <p data-uk="Разова покупка RingDrop Pro Lifetime ($4.99) обробляється безпосередньо Apple App Store через StoreKit 2. Ми не отримуємо і не зберігаємо дані твоєї банківської картки чи платіжну адресу.">
+        <h2 data-i18n="priv.s4Title">4. In-App Purchases</h2>
+        <p data-i18n="priv.s4Body">
           The one-time RingDrop Pro Lifetime unlock is processed directly by the Apple App Store via StoreKit 2. RingDrop never receives, processes, or stores your payment card or billing details.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="5. Сторонні сервіси та трекінг">5. Third-Party Services &amp; Tracking</h2>
-        <p data-uk="RingDrop не підключений до рекламних мереж, сервісів краш-репорту чи систем веб-аналітики. Додаток не відстежує користувачів між програмами або вебсайтами (NSPrivacyTracking = false).">
+        <h2 data-i18n="priv.s5Title">5. Third-Party Services &amp; Tracking</h2>
+        <p data-i18n="priv.s5Body">
           RingDrop does not embed third-party analytics, crash-reporting trackers, or advertising SDKs, and does not track users across apps or websites.
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="6. Приватність дітей">6. Children’s Privacy</h2>
-        <p data-uk="Оскільки RingDrop не збирає і не передає персональні дані користувачів будь-якого віку, додаток є безпечним для користувачів усіх вікових категорій (рейтинг 4+).">
+        <h2 data-i18n="priv.s6Title">6. Children’s Privacy</h2>
+        <p data-i18n="priv.s6Body">
           Because RingDrop does not collect or transmit any personal data from any user, it complies with children’s privacy protections worldwide (App Store 4+).
         </p>
       </section>
 
       <section class="doc-section">
-        <h2 data-uk="7. Контакти">7. Contact</h2>
-        <p data-uk="З будь-яких питань щодо конфіденційності звертайся за адресою:">For any privacy-related questions, please contact:</p>
+        <h2 data-i18n="priv.s7Title">7. Contact</h2>
+        <p data-i18n="priv.s7Body">For any privacy-related questions, please contact:</p>
         <p><a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a></p>
       </section>
     </div>
@@ -106,16 +120,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 RingDrop. <span data-uk="100% локально на iPhone.">100% On-Device Audio Studio.</span></p>
+      <p>© 2026 RingDrop. <span data-i18n="footer.tagline">100% On-Device Audio Studio.</span></p>
       <nav class="footer-links" aria-label="Footer">
-        <a href="index.html" data-uk="Головна">Home</a>
-        <a href="support.html" data-uk="Підтримка і FAQ">Support &amp; FAQ</a>
-        <a href="terms.html" data-uk="Умови та ліцензії">Terms &amp; Licenses</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="terms.html" data-i18n="footer.terms">Terms &amp; Licenses</a>
         <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
       </nav>
     </div>
   </footer>
 
+  <script src="i18n.js" defer></script>
   <script src="site.js" defer></script>
 </body>
 </html>

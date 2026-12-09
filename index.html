@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>RingDrop — Video to Ringtone Studio for iPhone</title>
+  <meta name="description" content="Turn any iPhone video, voice memo, or audio file into a custom ringtone in 15 seconds. Works directly on iOS 26+ without GarageBand. Pay once ($4.99), zero subscriptions.">
+  <meta property="og:title" content="RingDrop — Video to Ringtone Studio for iPhone">
+  <meta property="og:description" content="Extract audio from video, trim to 29.95s, normalize loudness, and set as iPhone ringtone — 100% offline.">
+  <meta property="og:image" content="assets/app-icon.png">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header is-wide">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon.png" alt="RingDrop icon" width="32" height="32">
+        <span>RingDrop</span>
+      </a>
+
+      <div class="header-controls">
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-pressed="false" aria-label="Switch language to Ukrainian">UA</button>
+
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span data-uk="Меню">Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu">
+            <li><a href="index.html" aria-current="page" data-uk="Головна">Home</a></li>
+            <li><a href="support.html" data-uk="Підтримка">Support</a></li>
+            <li><a href="privacy.html" data-uk="Приватність">Privacy</a></li>
+            <li><a href="terms.html" data-uk="Умови та аудіо">Terms &amp; Audio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" aria-labelledby="hero-title">
+      <div>
+        <span class="pill-badge" data-uk="iOS 26+ • Без GarageBand • 100% офлайн">iOS 26+ • No GarageBand • 100% Offline</span>
+        <h1 id="hero-title" data-uk="Перетвори будь-яке відео на рингтон для iPhone.">Turn any video into an iPhone ringtone in seconds.</h1>
+        <p class="hero-lead" data-uk="Витягни звук із відео, аудіофайлу чи запиши голос з мікрофона. Обріж до 30 секунд із точністю 0.1 с, підсиль гучність і встанови прямо через меню «Поділитися».">
+          Extract audio from Photos video, local files, or voice recordings. Trim with 0.1s precision, normalize loudness, and install directly via iOS Share Sheet.
+        </p>
+
+        <div class="cta-row" id="download">
+          <a class="btn-primary" href="#pricing" data-uk="Спробувати безкоштовно в App Store">Download on App Store</a>
+          <a class="btn-secondary" href="support.html#guide" data-uk="Як це працює на iOS 26+">How it works on iOS 26+</a>
+        </div>
+
+        <p class="hero-trust" data-uk="2 безкоштовні експорти • Далі $4.99 назавжди без підписок і реклами • 13 мов">
+          2 free exports included • Unlock forever for $4.99 (no weekly subscriptions, no ads) • 13 languages
+        </p>
+      </div>
+
+      <aside class="studio-card" aria-label="Interactive Ringtone Studio Demo">
+        <div class="studio-head">
+          <span class="studio-title">
+            <span class="studio-dot" aria-hidden="true"></span>
+            <span data-uk="Прев’ю студії • City Sunshine (CC0)">Studio Preview • City Sunshine (CC0)</span>
+          </span>
+          <span class="cap-badge">29.95s max</span>
+        </div>
+
+        <div id="studio-waveform" class="waveform-box" role="region" aria-label="Waveform selector">
+          <div id="waveform-bars" class="waveform-bars"></div>
+          <div class="wf-selection" aria-hidden="true"></div>
+          <div id="wf-playhead" class="wf-playhead" aria-hidden="true"></div>
+        </div>
+
+        <div class="time-readouts">
+          <div class="time-chip">
+            <span class="label" data-uk="ПОЧАТОК">START</span>
+            <span id="wf-start" class="val">0:02.0</span>
+          </div>
+          <div class="time-chip">
+            <span class="label" data-uk="ТРИВАЛІСТЬ">CLIP</span>
+            <span id="wf-duration" class="val">12.0s</span>
+          </div>
+          <div class="time-chip">
+            <span class="label" data-uk="КІНЕЦЬ">END</span>
+            <span id="wf-end" class="val">0:14.0</span>
+          </div>
+        </div>
+
+        <div class="studio-controls">
+          <button id="studio-play-btn" class="btn-primary" type="button">
+            <span id="studio-play-label" data-uk="Прослухати фрагмент">Preview Ringtone</span>
+          </button>
+          <span class="studio-hint" data-uk="Натисни або перетягни по хвилі">Tap or drag waveform</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="container section" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title" data-uk="3 кроки — і дзвінок звучить по-твоєму">Three taps from video clip to custom ringtone</h2>
+        <p data-uk="На iOS 26+ більше не потрібно експортувати проєкти через GarageBand або підключати iPhone до Mac.">On iOS 26+, Apple lets you set M4A/MP3 audio straight from the Share Sheet — no GarageBand detour required.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="step-num">1</span>
+          <h3 data-uk="Обери джерело звуку">Pick your audio source</h3>
+          <p data-uk="Відео з фотогалереї, аудіофайл (MP3, M4A, WAV), запис із мікрофона або один із 5 вбудованих студійних тонів CC0.">Pick any video from Photos, import an MP3/M4A/WAV file, record voice live, or test one of 5 built-in CC0 studio tones.</p>
+        </article>
+        <article class="card">
+          <span class="step-num">2</span>
+          <h3 data-uk="Обріж і підсиль звук">Trim &amp; polish locally</h3>
+          <p data-uk="Вибери точний уривок до 29.95 с, додай плавний старт/затухання, нормалізуй тихі ролики й підкрути гучність.">Select your exact hook (under 29.95s), apply smooth Fade In/Out, loudness normalization, and clean volume boost.</p>
+        </article>
+        <article class="card">
+          <span class="step-num">3</span>
+          <h3 data-uk="Натисни «Використати як рингтон»">Tap “Use as Ringtone”</h3>
+          <p data-uk="Відкрий системне меню «Поділитися» — iOS миттєво додасть твій рингтон у Налаштування → Звуки й вібрація.">Open the iOS Share Sheet and select Use as Ringtone — active immediately in Settings → Sounds &amp; Haptics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section" aria-labelledby="features-title">
+      <div class="section-head">
+        <h2 id="features-title" data-uk="Створено як справжня аудіостудія, а не рекламний спам">Built like a real audio utility</h2>
+        <p data-uk="Усі перетворення, DSP-обробка та аналіз хвилі виконуються виключно на процесорі твого iPhone.">Zero cloud uploads, zero trackers, and authentic studio DSP running entirely on-device.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3 data-uk="Витягування аудіо з відео">Video Audio Extraction</h3>
+          <p data-uk="Конвертуй збережені відео з галереї чи через Share Extension у чистий стерео AAC 44.1 кГц / 192 кбіт/с.">Convert clips from Photos or any app via Share Extension into crisp 44.1 kHz / 192 kbps stereo AAC.</p>
+        </article>
+        <article class="card">
+          <h3 data-uk="Нормалізація та підсилення">Peak Normalization &amp; Boost</h3>
+          <p data-uk="Тихий звук із відео вирівнюється до -0.5 dBFS із м’яким лімітером без кліпінгу та спотворень.">Quiet clips are brought up to -0.5 dBFS with a soft limiter so calls cut through clearly without distortion.</p>
+        </article>
+        <article class="card">
+          <h3 data-uk="Диктофон у форматі PCM">Studio Voice Recorder</h3>
+          <p data-uk="Записуй голос, гітару або смішні фрази прямо у додатку та одразу ріж їх на рингтон.">Record voice memos or live sound in lossless PCM and jump straight into waveform trimming.</p>
+        </article>
+        <article class="card">
+          <h3 data-uk="5 вбудованих треків CC0">5 Built-in Studio Tones</h3>
+          <p data-uk="Перевір весь процес миттєво на 5 готових мелодіях із відкритою ліцензією Public Domain.">Test trimming and exporting right away with 5 crisp, royalty-free CC0 1.0 Public Domain tracks.</p>
+        </article>
+        <article class="card">
+          <h3 data-uk="M4A (iOS 26+) та M4R (Classic)">M4A &amp; Classic M4R</h3>
+          <p data-uk="Рекомендований M4A для прямого встановлення в iOS 26+ або класичний M4R для Finder і GarageBand.">Export directly as M4A for iOS 26+ Share Sheet or M4R for Finder sync and GarageBand.</p>
+        </article>
+        <article class="card">
+          <h3 data-uk="100% приватності офлайн">100% On-Device Privacy</h3>
+          <p data-uk="Немає серверів, реєстрацій та аналітики. Твої відео та записи ніколи не покидають телефон.">No accounts, no servers, and no tracking SDKs. Your media stays strictly inside your iPhone.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="container section" aria-labelledby="pricing-title">
+      <div class="pricing-box">
+        <div>
+          <span class="pill-badge" data-uk="Чесна монетизація">Honest Pricing</span>
+          <h2 id="pricing-title" data-uk="Заплати один раз. Забудь про підписки.">Pay Once. Keep Forever.</h2>
+          <div class="price-tag">
+            <span class="price-amount">$4.99</span>
+            <span class="price-note" data-uk="Разова покупка • Безліміт назавжди">One-time Lifetime • No subscription</span>
+          </div>
+          <p class="hero-trust" data-uk="Почни з 2 безкоштовних рингтонів, щоб перевірити якість на своєму iPhone перед покупкою.">
+            Includes 2 full free ringtone exports so you can verify everything on your iPhone first.
+          </p>
+        </div>
+
+        <ul class="check-list">
+          <li data-uk="2 перші рингтони — повністю безкоштовно">2 full exports completely free</li>
+          <li data-uk="Жодних тижневих списань по $7.99/тиж">Zero $7.99/week dark-pattern trials</li>
+          <li data-uk="Жодної реклами на весь екран">Zero ads or pop-up interruptions</li>
+          <li data-uk="Працює Family Sharing (Сімейний доступ Apple)">Supports Apple Family Sharing</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 RingDrop. <span data-uk="100% локально на iPhone.">100% On-Device Audio Studio.</span></p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="support.html" data-uk="Підтримка і FAQ">Support &amp; FAQ</a>
+        <a href="privacy.html" data-uk="Політика конфіденційності">Privacy Policy</a>
+        <a href="terms.html" data-uk="Умови та ліцензії">Terms &amp; Licenses</a>
+        <a href="mailto:support@ringdrop.app">support@ringdrop.app</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>

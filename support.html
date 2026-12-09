@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Support &amp; FAQ — RingDrop</title>
+  <meta name="description" content="How to set custom iPhone ringtones with RingDrop on iOS 26+ (without GarageBand) and iOS 17–18, restore purchases, and contact support.">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header is-wide">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon.png" alt="RingDrop icon" width="32" height="32">
+        <span>RingDrop</span>
+      </a>
+
+      <div class="header-controls">
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-pressed="false" aria-label="Switch language to Ukrainian">UA</button>
+
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span data-uk="Меню">Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu">
+            <li><a href="index.html" data-uk="Головна">Home</a></li>
+            <li><a href="support.html" aria-current="page" data-uk="Підтримка">Support</a></li>
+            <li><a href="privacy.html" data-uk="Приватність">Privacy</a></li>
+            <li><a href="terms.html" data-uk="Умови та аудіо">Terms &amp; Audio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <header class="doc-header">
+      <h1 data-uk="Підтримка та відповіді (FAQ)">Support &amp; Help Center</h1>
+      <p class="doc-meta" data-uk="Покрокові інструкції для iOS 26+, iOS 17–18, відновлення покупок і прямий контакт розробника.">Guides for iOS 26+ and iOS 17–18, restoring Pro Lifetime, and direct developer support.</p>
+    </header>
+
+    <div class="doc-body">
+      <section id="guide" class="doc-section">
+        <h2 data-uk="Як встановити рингтон на iPhone (iOS 26 і новіші)">Setting a Ringtone on iPhone (iOS 26+)</h2>
+        <ul>
+          <li data-uk="1. Обріж будь-який уривок у студії RingDrop (до 29.95 с) та натисни «Зберегти та встановити рингтон».">1. Trim your clip in RingDrop (up to 29.95 seconds) and tap Export &amp; Set as Ringtone.</li>
+          <li data-uk="2. Натисни «Поділитися рингтоном» (M4A рекомендовано).">2. Tap Share Ringtone (M4A format is recommended for iOS 26+).</li>
+          <li data-uk="3. Прогорни системне меню «Поділитися» вниз і вибери «Використати як рингтон» (Use as Ringtone).">3. Scroll down the iOS Share Sheet and tap “Use as Ringtone”.</li>
+          <li data-uk="4. Готово — рингтон автоматично з’явиться у Налаштуваннях iOS → Звуки й вібрація → Рингтон.">4. Done — your custom ringtone is immediately available under Settings → Sounds &amp; Haptics → Ringtone.</li>
+        </ul>
+      </section>
+
+      <section class="accordion" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" data-uk="Часті запитання">Frequently Asked Questions</h2>
+
+        <details open>
+          <summary data-uk="У мене iOS 18 або iOS 17 і немає кнопки «Використати як рингтон». Що робити?">I use iOS 18 or earlier and don’t see “Use as Ringtone”.</summary>
+          <p class="accordion-answer" data-uk="Натисни «Поділитися рингтоном» → «Зберегти у Файли», далі відкрий безкоштовний додаток Apple GarageBand, перетягни файл на доріжку, натисни «Поділитися → Рингтон». Або вибери формат M4R для синхронізації через Finder на Mac.">
+            Tap Share Ringtone → Save to Files, open Apple’s free GarageBand app, drop the audio onto a track, and share as Ringtone. Alternatively, export in M4R format and drag it onto your iPhone in Finder on Mac.
+          </p>
+        </details>
+
+        <details>
+          <summary data-uk="iOS каже, що рингтон із таким іменем вже існує. Чому?">iOS says a ringtone with this name already exists.</summary>
+          <p class="accordion-answer" data-uk="RingDrop автоматично додає короткий унікальний слаг до кожного файлу (наприклад, City Sunshine-k7m2.m4a), щоб ти міг створювати скільки завгодно версій. Якщо ти перейменуєш рингтон у списку RingDrop, файл на диску також оновиться з новим іменем.">
+            RingDrop automatically appends a short unique slug to every exported file (such as City Sunshine-k7m2.m4a) so repeats never collide. You can also rename any saved tone via long-press → Rename, which updates the file name cleanly.
+          </p>
+        </details>
+
+        <details>
+          <summary data-uk="Чому максимальна тривалість обмежена 30 секундами?">Why is the clip length capped at 29.95 seconds?</summary>
+          <p class="accordion-answer" data-uk="Це системне обмеження iOS: Apple дозволяє встановлювати на дзвінок лише аудіофайли тривалістю до 30.0 секунд. Обмеження 29.95 с гарантує, що округлення AAC-кодека ніколи не перевищить 30 секунд.">
+            Apple iOS strictly limits custom call ringtones to 30 seconds. Capping exports at 29.95 seconds ensures AAC frame rounding never exceeds the system limit.
+          </p>
+        </details>
+
+        <details>
+          <summary data-uk="Як відновити покупку Pro після перевстановлення або на новому iPhone?">How do I restore my Pro Lifetime purchase on a new iPhone?</summary>
+          <p class="accordion-answer" data-uk="Переконайся, що на iPhone увімкнений той самий Apple ID, відкрий ⚙ (Налаштування) у RingDrop і натисни «Відновити покупки». Платіж підтягнеться безкоштовно.">
+            Make sure you are signed in with the same Apple ID, open Settings (gear icon) inside RingDrop, and tap Restore Purchases.
+          </p>
+        </details>
+
+        <details>
+          <summary data-uk="Чому не записується голос або не видно відео?">Microphone or video permission was denied — how do I fix it?</summary>
+          <p class="accordion-answer" data-uk="Відкрий Налаштування iOS → Програми → RingDrop і увімкни доступ до Мікрофона (для запису) або Фото (для відео з галереї). Додаток не відправляє файли на жодні сервери.">
+            Open iOS Settings → Apps → RingDrop and allow access to Microphone or Photos. RingDrop processes everything locally and never uploads your media.
+          </p>
+        </details>
+      </section>
+
+      <section class="doc-section" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" data-uk="Написати в підтримку">Contact Support</h2>
+        <p data-uk="Якщо виникла помилка з експортом, покупкою чи встановленням рингтону — напиши нам на email. Зазвичай відповідаємо протягом 24 годин.">
+          If you hit any issue with exporting audio, Share Sheet installation, or restoring Pro, reach out directly by email. We typically reply within 24 hours.
+        </p>
+        <p class="mt-1">
+          <a class="btn-primary" href="mailto:support@ringdrop.app?subject=RingDrop%20Support">support@ringdrop.app</a>
+        </p>
+        <ul>
+          <li data-uk="Модель iPhone та версія iOS (наприклад, iPhone 15, iOS 26.1)">Your iPhone model and iOS version (e.g., iPhone 15, iOS 26.1)</li>
+          <li data-uk="Джерело аудіо (відео з Фото, локальний файл, запис з мікрофона)">Source type (Photos video, Files, or Voice Recorder)</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 RingDrop. <span data-uk="100% локально на iPhone.">100% On-Device Audio Studio.</span></p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html" data-uk="Головна">Home</a>
+        <a href="privacy.html" data-uk="Політика конфіденційності">Privacy Policy</a>
+        <a href="terms.html" data-uk="Умови та ліцензії">Terms &amp; Licenses</a>
+        <a href="mailto:support@ringdrop.app">support@ringdrop.app</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>

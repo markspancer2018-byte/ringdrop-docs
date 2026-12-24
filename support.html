@@ -18,21 +18,28 @@
       </a>
 
       <div class="header-controls">
-        <select id="lang-select" class="lang-select" aria-label="Language">
-          <option value="en">EN • English</option>
-          <option value="uk">UK • Українська</option>
-          <option value="de">DE • Deutsch</option>
-          <option value="es">ES • Español</option>
-          <option value="fr">FR • Français</option>
-          <option value="it">IT • Italiano</option>
-          <option value="pl">PL • Polski</option>
-          <option value="pt">PT • Português</option>
-          <option value="nl">NL • Nederlands</option>
-          <option value="tr">TR • Türkçe</option>
-          <option value="ja">JA • 日本語</option>
-          <option value="ko">KO • 한국어</option>
-          <option value="zh-Hans">ZH • 简体中文</option>
-        </select>
+        <div class="lang-picker">
+          <span id="lang-code" class="lang-code" aria-hidden="true">EN</span>
+          <svg class="lang-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <select id="lang-select" class="lang-select" aria-label="Language">
+            <option value="en">EN • English</option>
+            <option value="uk">UK • Українська</option>
+            <option value="de">DE • Deutsch</option>
+            <option value="es">ES • Español</option>
+            <option value="fr">FR • Français</option>
+            <option value="it">IT • Italiano</option>
+            <option value="pl">PL • Polski</option>
+            <option value="pt">PT • Português</option>
+            <option value="nl">NL • Nederlands</option>
+            <option value="tr">TR • Türkçe</option>
+            <option value="ja">JA • 日本語</option>
+            <option value="ko">KO • 한국어</option>
+            <option value="zh-Hans">ZH • 简体中文</option>
+            <option value="zh-Hant">TW • 繁體中文</option>
+          </select>
+        </div>
 
         <nav class="site-nav" aria-label="Primary">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
@@ -63,7 +70,7 @@
       <section id="guide" class="doc-section">
         <h2 data-i18n="sup.guideTitle">Setting a Ringtone or Alert on iPhone (iOS 26+)</h2>
         <ul>
-          <li data-i18n="sup.guide1">1. Pick Ringtone (up to 29.95s) or Alert (1–5s), trim with auto-zoom and tap-to-seek, optionally apply Slowed + Reverb, Fade In/Out, or Loop up to 20s, and tap Export.</li>
+          <li data-i18n="sup.guide1">1. Pick Ringtone (up to 29.95s) or Alert (1–5s), trim with auto-zoom and tap-to-seek, optionally layer up to 4 tracks in the mixer, apply Slowed + Reverb, Fade In/Out, or Loop up to 20s, and tap Export.</li>
           <li data-i18n="sup.guide2">2. Tap Share Ringtone (M4A format is recommended for iOS 26+).</li>
           <li data-i18n="sup.guide3">3. Scroll down the iOS Share Sheet and tap “Use as Ringtone”.</li>
           <li data-i18n="sup.guide4">4. Done — your custom tone is immediately available under Settings → Sounds &amp; Haptics for calls, text tones, and alarms.</li>
@@ -76,7 +83,7 @@
         <details open>
           <summary data-i18n="sup.q1">How do I import a video downloaded from Telegram or Safari?</summary>
           <p class="accordion-answer" data-i18n="sup.a1">
-            In Telegram, tap Share → Save Video (then open From Video in RingDrop; if an older file date hides it, check Collections → Recently Saved) or Save to Files. Videos downloaded in Safari (MP4, MOV) save to the Files app — open them directly via From Files (MP3, M4A, WAV, MP4, MOV).
+            Send videos straight to RingDrop using the iOS Share Sheet (Share → RingDrop) from Telegram, Safari, or Files. You can also tap Save Video (then open From Video in RingDrop; if an older file date hides it, check Collections → Recently Saved) or Save to Files and open via From Files (MP3, M4A, WAV, MP4, MOV).
           </p>
         </details>
 
@@ -98,6 +105,13 @@
           <summary data-i18n="sup.q4">How do Slowed + Reverb, Sped Up, and Loop to 20s work?</summary>
           <p class="accordion-answer" data-i18n="sup.a4">
             In Ringtone (30s) mode, clips up to 8s reveal a Loop Short Clip (to 20s) toggle that repeats them seamlessly with smooth crossfades. Slowed + Reverb (0.85× + stereo reverb), Sped Up (1.22×), and Fade In/Out preview live in the editor and process 100% on-device.
+          </p>
+        </details>
+
+        <details>
+          <summary data-i18n="sup.q9">How does the 4-Track Ringtone Mixer work?</summary>
+          <p class="accordion-answer" data-i18n="sup.a9">
+            In the editor, tap + Add in the Track Mixer to layer up to 4 clips from Photos, Files, or Voice Recorder onto one 30s timeline. Stack tracks simultaneously (like voice over music) or place them back-to-back with individual volume sliders and live mix preview.
           </p>
         </details>
 

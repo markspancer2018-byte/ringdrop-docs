@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>RingDrop: Ringtone Maker — Video to Ringtone &amp; Alert Studio for iPhone</title>
-  <meta name="description" content="Turn any iPhone video, MP4/MOV file, or voice memo into a ringtone or alert tone in seconds. Slowed + Reverb, Sped Up, auto-zoom waveform, 6 themes, 13 languages, 6 MB offline.">
+  <meta name="description" content="Turn any iPhone video, MP4/MOV file, or voice memo into a ringtone or alert tone in seconds. 4-track ringtone mixer, Slowed + Reverb, Sped Up, auto-zoom waveform, 6 themes, 13 languages, 6 MB offline.">
   <meta property="og:title" content="RingDrop: Ringtone Maker — Video to Ringtone &amp; Alert Studio for iPhone">
-  <meta property="og:description" content="Extract audio from videos and files, trim to 29.95s or 5s alerts with auto-zoom and Slowed + Reverb, and set on iOS 26+ without GarageBand.">
+  <meta property="og:description" content="Extract audio from videos and files, layer up to 4 tracks in the mixer, trim to 29.95s or 5s alerts with Slowed + Reverb, and set on iOS 26+ without GarageBand.">
   <meta property="og:image" content="assets/app-icon.png">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
@@ -22,21 +22,28 @@
       </a>
 
       <div class="header-controls">
-        <select id="lang-select" class="lang-select" aria-label="Language">
-          <option value="en">EN • English</option>
-          <option value="uk">UK • Українська</option>
-          <option value="de">DE • Deutsch</option>
-          <option value="es">ES • Español</option>
-          <option value="fr">FR • Français</option>
-          <option value="it">IT • Italiano</option>
-          <option value="pl">PL • Polski</option>
-          <option value="pt">PT • Português</option>
-          <option value="nl">NL • Nederlands</option>
-          <option value="tr">TR • Türkçe</option>
-          <option value="ja">JA • 日本語</option>
-          <option value="ko">KO • 한국어</option>
-          <option value="zh-Hans">ZH • 简体中文</option>
-        </select>
+        <div class="lang-picker">
+          <span id="lang-code" class="lang-code" aria-hidden="true">EN</span>
+          <svg class="lang-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <select id="lang-select" class="lang-select" aria-label="Language">
+            <option value="en">EN • English</option>
+            <option value="uk">UK • Українська</option>
+            <option value="de">DE • Deutsch</option>
+            <option value="es">ES • Español</option>
+            <option value="fr">FR • Français</option>
+            <option value="it">IT • Italiano</option>
+            <option value="pl">PL • Polski</option>
+            <option value="pt">PT • Português</option>
+            <option value="nl">NL • Nederlands</option>
+            <option value="tr">TR • Türkçe</option>
+            <option value="ja">JA • 日本語</option>
+            <option value="ko">KO • 한국어</option>
+            <option value="zh-Hans">ZH • 简体中文</option>
+            <option value="zh-Hant">TW • 繁體中文</option>
+          </select>
+        </div>
 
         <nav class="site-nav" aria-label="Primary">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
@@ -63,7 +70,7 @@
         <span class="pill-badge" data-i18n="hero.badge">iOS 26+ • No GarageBand • 6 MB Offline</span>
         <h1 id="hero-title" data-i18n="hero.title">Turn any video into an iPhone ringtone or alert tone.</h1>
         <p class="hero-lead" data-i18n="hero.lead">
-          Extract audio from Photos, MP4/MOV files, or Voice Recorder. Cut 30s Ringtones or 5s Alerts with auto-zoom, add Slowed + Reverb, loop short clips, and install via iOS Share Sheet.
+          Extract audio from Photos, Files, or Voice Recorder, layer up to 4 tracks in the mixer, cut 30s Ringtones or 5s Alerts with Slowed + Reverb, loop short clips, and install via iOS Share Sheet.
         </p>
 
         <div class="cta-row" id="download">
@@ -111,7 +118,7 @@
           </div>
         </div>
 
-        <div class="segmented-row" role="group" aria-label="Sound effect preset">
+        <div class="segmented-row segmented-row--effects" role="group" aria-label="Sound effect preset">
           <button class="seg-btn" type="button" data-effect-choice="original" aria-pressed="true" data-i18n="studio.effectOriginal">Original</button>
           <button class="seg-btn" type="button" data-effect-choice="slowed" aria-pressed="false">Slowed + Reverb</button>
           <button class="seg-btn" type="button" data-effect-choice="spedup" aria-pressed="false">Sped Up</button>
@@ -153,7 +160,7 @@
         <article class="card">
           <span class="step-num">2</span>
           <h3 data-i18n="how.s2Title">Trim &amp; polish locally</h3>
-          <p data-i18n="how.s2Body">Choose Ringtone (30s) or Alert (5s) with auto-zoom &amp; minimap, apply live Fade In/Out, Slowed + Reverb, Sped Up, or 20s short-clip loop.</p>
+          <p data-i18n="how.s2Body">Choose Ringtone (30s) or Alert (5s), optionally layer tracks in the 4-track mixer, trim with auto-zoom &amp; minimap, apply Fade In/Out, Slowed + Reverb, Sped Up, or 20s short-clip loop.</p>
         </article>
         <article class="card">
           <span class="step-num">3</span>
@@ -171,28 +178,28 @@
 
       <div class="grid-3">
         <article class="card">
-          <h3 data-i18n="feat.f1Title">Ringtone (30s) &amp; Alert (5s) Modes</h3>
-          <p data-i18n="feat.f1Body">Switch effortlessly between full 30s call ringtones and punchy 1–5s notification tones with saved selection spans.</p>
+          <h3 data-i18n="feat.f1Title">4-Track Ringtone Mixer</h3>
+          <p data-i18n="feat.f1Body">Layer up to 4 videos, songs, or voice recordings simultaneously or back-to-back on one 30s timeline with per-track volume.</p>
         </article>
         <article class="card">
-          <h3 data-i18n="feat.f2Title">Slowed + Reverb &amp; Sped Up</h3>
-          <p data-i18n="feat.f2Body">On-device 0.85× Slowed + stereo Reverb and 1.22× Sped Up presets with instant real-time preview before exporting.</p>
+          <h3 data-i18n="feat.f2Title">Ringtone (30s) &amp; Alert (5s) Modes</h3>
+          <p data-i18n="feat.f2Body">Switch effortlessly between full 30s call ringtones and punchy 1–5s notification tones with auto-zoom, minimap, and tap-to-seek.</p>
         </article>
         <article class="card">
-          <h3 data-i18n="feat.f3Title">Auto-Zoom, Minimap &amp; Tap-to-Seek</h3>
-          <p data-i18n="feat.f3Body">Long tracks auto-zoom with a full-track minimap, tap anywhere inside the clip to hear from that instant, plus live Fade In/Out preview.</p>
+          <h3 data-i18n="feat.f3Title">Slowed + Reverb &amp; Sped Up</h3>
+          <p data-i18n="feat.f3Body">On-device 0.85× Slowed + stereo Reverb, 1.22× Sped Up, and live Fade In/Out preview before exporting.</p>
         </article>
         <article class="card">
           <h3 data-i18n="feat.f4Title">Loop Short Clips &amp; Boost</h3>
           <p data-i18n="feat.f4Body">Seamlessly loops short 2–5s clips up to 20s with crossfades so iOS doesn’t insert silence, plus -0.5 dBFS peak normalization.</p>
         </article>
         <article class="card">
-          <h3 data-i18n="feat.f5Title">Photos, Files (MP4/MOV) &amp; Mic</h3>
-          <p data-i18n="feat.f5Body">Extract audio from Photos videos, open MP3/M4A/WAV/MP4/MOV from Files, record voice in PCM, or try 5 built-in CC0 tones.</p>
+          <h3 data-i18n="feat.f5Title">Photos, Files, Share Sheet &amp; Mic</h3>
+          <p data-i18n="feat.f5Body">Extract audio from Photos, Files (MP3/M4A/WAV/MP4/MOV), send videos directly via iOS Share Extension, or record live voice.</p>
         </article>
         <article class="card">
           <h3 data-i18n="feat.f6Title">6 Accent Themes &amp; 13 Languages</h3>
-          <p data-i18n="feat.f6Body">Customize Light/Dark mode, 6 accent colors, and optional winter decor across 13 languages — 100% offline privacy.</p>
+          <p data-i18n="feat.f6Body">Customize Light/Dark mode, 6 accent colors, and iPhone Duo support across 13 languages — 100% offline privacy.</p>
         </article>
       </div>
     </section>

@@ -18,21 +18,28 @@
       </a>
 
       <div class="header-controls">
-        <select id="lang-select" class="lang-select" aria-label="Language">
-          <option value="en">EN • English</option>
-          <option value="uk">UK • Українська</option>
-          <option value="de">DE • Deutsch</option>
-          <option value="es">ES • Español</option>
-          <option value="fr">FR • Français</option>
-          <option value="it">IT • Italiano</option>
-          <option value="pl">PL • Polski</option>
-          <option value="pt">PT • Português</option>
-          <option value="nl">NL • Nederlands</option>
-          <option value="tr">TR • Türkçe</option>
-          <option value="ja">JA • 日本語</option>
-          <option value="ko">KO • 한국어</option>
-          <option value="zh-Hans">ZH • 简体中文</option>
-        </select>
+        <div class="lang-picker">
+          <span id="lang-code" class="lang-code" aria-hidden="true">EN</span>
+          <svg class="lang-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <select id="lang-select" class="lang-select" aria-label="Language">
+            <option value="en">EN • English</option>
+            <option value="uk">UK • Українська</option>
+            <option value="de">DE • Deutsch</option>
+            <option value="es">ES • Español</option>
+            <option value="fr">FR • Français</option>
+            <option value="it">IT • Italiano</option>
+            <option value="pl">PL • Polski</option>
+            <option value="pt">PT • Português</option>
+            <option value="nl">NL • Nederlands</option>
+            <option value="tr">TR • Türkçe</option>
+            <option value="ja">JA • 日本語</option>
+            <option value="ko">KO • 한국어</option>
+            <option value="zh-Hans">ZH • 简体中文</option>
+            <option value="zh-Hant">TW • 繁體中文</option>
+          </select>
+        </div>
 
         <nav class="site-nav" aria-label="Primary">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
@@ -56,7 +63,7 @@
   <main class="container">
     <header class="doc-header">
       <h1 data-i18n="term.title">Terms of Use &amp; Audio Licenses</h1>
-      <p class="doc-meta" data-i18n="term.meta">Effective Date: December 9, 2026</p>
+      <p class="doc-meta" data-i18n="term.meta">Effective Date: December 24, 2026</p>
     </header>
 
     <div class="doc-body">

@@ -51,8 +51,25 @@
 
   // 2. 13-Language Engine (matches RingDrop iOS app localizations; strictly no Russian)
   const LANG_KEY = "ringdrop.siteLang";
-  const SUPPORTED_LANGS = ["en", "uk", "de", "es", "fr", "it", "pl", "pt", "nl", "tr", "ja", "ko", "zh-Hans"];
+  const SUPPORTED_LANGS = ["en", "uk", "de", "es", "fr", "it", "pl", "pt", "nl", "tr", "ja", "ko", "zh-Hans", "zh-Hant"];
   const langSelect = document.getElementById("lang-select");
+  const langCodeBadge = document.getElementById("lang-code");
+  const LANG_CODES = {
+    en: "EN",
+    uk: "UK",
+    de: "DE",
+    es: "ES",
+    fr: "FR",
+    it: "IT",
+    pl: "PL",
+    pt: "PT",
+    nl: "NL",
+    tr: "TR",
+    ja: "JA",
+    ko: "KO",
+    "zh-Hans": "ZH",
+    "zh-Hant": "TW"
+  };
   const dict = window.RINGDROP_I18N || {};
   const translatableNodes = Array.from(document.querySelectorAll("[data-i18n]"));
 
@@ -70,7 +87,12 @@
     const lower = raw.trim().toLowerCase();
     if (lower.startsWith("ru")) return null;
     if (SUPPORTED_LANGS.includes(raw)) return raw;
-    if (lower.startsWith("zh")) return "zh-Hans";
+    if (lower.startsWith("zh")) {
+      if (lower.includes("hant") || lower.includes("tw") || lower.includes("hk") || lower.includes("mo")) {
+        return "zh-Hant";
+      }
+      return "zh-Hans";
+    }
     const base = lower.split("-")[0];
     return SUPPORTED_LANGS.includes(base) ? base : null;
   }
@@ -116,6 +138,9 @@
     }
     if (langSelect && langSelect.value !== safeLang) {
       langSelect.value = safeLang;
+    }
+    if (langCodeBadge) {
+      langCodeBadge.textContent = LANG_CODES[safeLang] || safeLang.slice(0, 2).toUpperCase();
     }
     try {
       localStorage.setItem(LANG_KEY, safeLang);

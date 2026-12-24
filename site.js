@@ -352,7 +352,7 @@
         }
         windowDuration = mode === "alert" ? 4.0 : 12.0;
         if (capBadge) {
-          capBadge.textContent = mode === "alert" ? "5.0s max" : "29.95s max";
+          capBadge.textContent = mode === "alert" ? "5s max" : "30s max";
         }
         startTime = Math.min(startTime, totalDuration - windowDuration);
         endTime = startTime + windowDuration;

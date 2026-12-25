@@ -1013,10 +1013,12 @@
     max-inline-size: 74ch;
     padding-block-end: 3.5rem;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
   }
 
   .doc-section {
+    min-inline-size: 0;
     background-color: var(--surface);
     border: 1px solid var(--hairline);
     border-radius: var(--radius-md);
@@ -1041,6 +1043,7 @@
   }
 
   .callout-success {
+    min-inline-size: 0;
     background-color: var(--success-soft);
     border: 1px solid color-mix(in srgb, var(--success) 35%, transparent);
     border-radius: var(--radius-md);
@@ -1128,6 +1131,7 @@
 
   /* Responsive Table */
   .table-wrap {
+    max-inline-size: 100%;
     overflow-x: auto;
     border: 1px solid var(--hairline);
     border-radius: var(--radius-md);

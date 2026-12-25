@@ -1,0 +1,44 @@
+# RingDrop: Ringtone Maker
+
+> Ultralight (6 MB), 100% offline iOS ringtone and alert tone studio for iPhone. Turn any video, audio file, or voice memo into a custom 30s ringtone or 1–5s alert tone and set it directly on iOS 26+ via Share Sheet — with no GarageBand, no ads, and no weekly subscriptions.
+
+- **App Store:** https://apps.apple.com/app/ringdrop-ringtone-maker/id6847584068 (Apple ID: `6847584068`)
+- **Product Hunt:** https://www.producthunt.com/posts/ringdrop-ringtone-maker
+- **Website:** https://markspancer2018-byte.github.io/ringdrop-docs/
+- **Current Version:** v1.1.1
+- **Developer:** Oleksandr Prytula
+- **Support Email:** markspancer2018@gmail.com
+- **Platform:** iPhone / iOS (direct Share Sheet setup on iOS 26+; GarageBand or Mac Finder fallback on iOS 17–18)
+
+## Core Problem Solved
+
+Most iPhone ringtone maker apps lock basic exporting behind $4.99–$7.99/week recurring subscriptions, force ad pop-ups, or upload personal videos to remote servers. RingDrop solves this with a tiny 6 MB on-device app that extracts audio locally and installs ringtones directly on iOS 26+ without GarageBand or a computer.
+
+## Pricing Model
+
+- **Free Trial Exports:** 2 full ringtone or alert exports completely free (no credit card or trial trap).
+- **Pro Lifetime:** **$4.99 one-time purchase** (local taxes/VAT may apply). No subscriptions, no recurring charges, no ads, includes Apple Family Sharing.
+
+## Key Features
+
+- **Direct iOS 26+ Setup (No GarageBand):** Export M4A (capped at 29.95s so AAC rounding never exceeds Apple's 30s limit) and tap Share → "Use as Ringtone".
+- **4-Track Ringtone Mixer:** Layer up to 4 clips (videos, audio files, or voice recordings) simultaneously or back-to-back on one 30s timeline with per-track volume sliders and live mix preview.
+- **Ringtone (30s) & Alert (1–5s) Modes:** Auto-zoom waveform editor with minimap and tap-to-seek for calls, texts, and alarms.
+- **On-Device Audio Effects:** Slowed + Reverb (0.85× + stereo reverb), Sped Up (1.22×), Fade In/Out, Loop Short Clips up to 20s with crossfades, and -0.5 dBFS peak normalization.
+- **Import Sources:** Photos videos (privacy-preserving PhotosPicker), Files (MP3, M4A, WAV, MP4, MOV), iOS Share Extension (from Telegram, Safari, Files), Voice Recorder, and 5 built-in CC0 studio tones.
+- **Privacy & Footprint:** 6 MB app size, 100% offline processing, zero cloud uploads, zero analytics/tracking SDKs (`NSPrivacyTracking = false`).
+- **Customization & Languages:** Light/Dark mode, 6 accent color themes, iPhone Duo layout support, and 14 languages (English, Ukrainian, German, Spanish, French, Italian, Polish, Portuguese, Dutch, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese).
+
+## Quick Setup Guide (iOS 26+)
+
+1. Open RingDrop and choose a source (Photos video, Files MP3/M4A/WAV/MP4/MOV, Share Extension from Telegram/Safari, Voice Recorder, or a built-in CC0 studio tone).
+2. Trim your Ringtone (up to 29.95s) or Alert (1–5s). Optionally combine up to 4 tracks in the mixer, enable Loop Short Clip (to 20s), or apply Slowed + Reverb / Sped Up / Fade In/Out, then tap Export.
+3. Tap Share Ringtone → scroll down the iOS Share Sheet → tap **Use as Ringtone**. It activates immediately under Settings → Sounds & Haptics.
+
+## Pages
+
+- [Home](https://markspancer2018-byte.github.io/ringdrop-docs/): Interactive waveform preview, features, pricing, and 14-language selector.
+- [iOS 26 Ringtone Guide (No GarageBand)](https://markspancer2018-byte.github.io/ringdrop-docs/ios-26-ringtone-guide.html): Step-by-step instructions for setting custom iPhone ringtones from video without GarageBand, iOS 17–18 fallback, and comparison vs subscription ringtone apps.
+- [Support & FAQ](https://markspancer2018-byte.github.io/ringdrop-docs/support.html): Troubleshooting for Telegram/Safari imports, Photos private access, 4-track mixer, restoring Pro Lifetime, and developer email.
+- [Privacy Policy](https://markspancer2018-byte.github.io/ringdrop-docs/privacy.html): Details on 100% on-device processing and zero data collection.
+- [Terms & Audio Licenses](https://markspancer2018-byte.github.io/ringdrop-docs/terms.html): Standard EULA reference and CC0 1.0 Public Domain licenses for built-in studio tones.
